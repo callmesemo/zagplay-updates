@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "0.9.9",
-  "notes": "Age rating card on every page. Missing cards are filled from TMDB (original language, anime).",
+  "versionCode": 41,
+  "versionName": "0.9.10",
+  "notes": "No \"Original\" language card on your version.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
