@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "0.9.15",
-  "notes": "Row logos: logos with their own colours (DC, Marvel) keep them instead of turning into a white shape.",
+  "versionCode": 48,
+  "versionName": "0.9.17",
+  "notes": "Rows you add from TMDB show everything your provider has for them (up to 500 TMDB titles). Smarter TMDB search; new country list.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
