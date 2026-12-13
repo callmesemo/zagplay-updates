@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "0.9.11",
-  "notes": "Studio rows show the studio's logo. Shortcut to Home rows beside \"Library\".",
+  "versionCode": 43,
+  "versionName": "0.9.12",
+  "notes": "Home rows: delete any row (My Movies, My TV Shows, Trending, Recently Added and Last Watched can only be hidden).",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay.apk"
 }
