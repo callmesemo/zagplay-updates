@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "0.9.5",
-  "notes": "New page buttons, choose your external player, Home rows manager (hide, move, add rows from TMDB), new startup screen, in-app updates.",
+  "versionCode": 37,
+  "versionName": "0.9.6",
+  "notes": "New app icon and TV banner in the ZAGPlay style.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay.apk"
 }
