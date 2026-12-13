@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "0.9.14",
-  "notes": "Rows window: a new row no longer shows \"Empty\" while Home reloads; the count of titles found is shown.",
+  "versionCode": 46,
+  "versionName": "0.9.15",
+  "notes": "Row logos: logos with their own colours (DC, Marvel) keep them instead of turning into a white shape.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay.apk"
 }
