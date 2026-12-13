@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "0.9.6",
-  "notes": "New app icon and TV banner in the ZAGPlay style.",
+  "versionCode": 38,
+  "versionName": "0.9.7",
+  "notes": "Sign in with an M3U link. Settings > Subtitle keys: type your own subtitle keys on the TV.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay.apk"
 }
