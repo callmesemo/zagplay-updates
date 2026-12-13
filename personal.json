@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "0.9.10",
-  "notes": "No \"Original\" language card on your version.",
+  "versionCode": 42,
+  "versionName": "0.9.11",
+  "notes": "Studio rows show the studio's logo. Shortcut to Home rows beside \"Library\".",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
