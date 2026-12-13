@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "0.9.12",
-  "notes": "Home rows: delete any row (My Movies, My TV Shows, Trending, Recently Added and Last Watched can only be hidden).",
+  "versionCode": 44,
+  "versionName": "0.9.13",
+  "notes": "Family rows can be edited like Home rows. Empty rows are marked. Studio logos in the libraries.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-64.apk"
 }
