@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "0.9.7",
-  "notes": "Sign in with an M3U link. Settings > Subtitle keys: type your own subtitle keys on the TV.",
+  "versionCode": 39,
+  "versionName": "0.9.8",
+  "notes": "Ready to use: TMDB and OpenSubtitles work without your own keys. Your keys in Settings still come first.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay.apk"
 }
