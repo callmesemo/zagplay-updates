@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "0.9.15",
-  "notes": "Row logos: logos with their own colours (DC, Marvel) keep them instead of turning into a white shape.",
+  "versionCode": 50,
+  "versionName": "0.9.19",
+  "notes": "Smarter TMDB search (biggest studios first, with their number of titles). Rows you add show everything your provider has. Browsing the left Library list no longer moves the rows.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay.apk"
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "0.9.17",
-  "notes": "Rows you add from TMDB show everything your provider has for them (up to 500 TMDB titles). Smarter TMDB search; new country list.",
+  "versionCode": 50,
+  "versionName": "0.9.19",
+  "notes": "Smarter TMDB search (biggest studios first, with their number of titles). Rows you add show everything your provider has. Browsing the left Library list no longer moves the rows.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
