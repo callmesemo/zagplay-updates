@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "0.9.13",
-  "notes": "Family rows can be edited like Home rows. Empty rows are marked. Studio logos in the libraries.",
+  "versionCode": 45,
+  "versionName": "0.9.14",
+  "notes": "Rows window: a new row no longer shows \"Empty\" while Home reloads; the count of titles found is shown.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-64.apk"
 }
