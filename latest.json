@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "0.9.20",
+  "versionCode": 52,
+  "versionName": "0.9.21",
   "notes": "Refresh button beside \"Library\" (Home and Family). TMDB search: no more falling back to the rows window; fewer words tried when nothing is found.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay.apk"
 }
