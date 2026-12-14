@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "0.9.21",
-  "notes": "Refresh button beside \"Library\" (Home and Family). TMDB search: no more falling back to the rows window; fewer words tried when nothing is found.",
+  "versionCode": 53,
+  "versionName": "0.9.22",
+  "notes": "Emblem logos show the row name beside them. New: TV network or platform rows (Netflix, HBO, Disney+\u2026). Version shown in Settings.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay.apk"
 }
