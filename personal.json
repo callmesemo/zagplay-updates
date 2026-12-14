@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "0.9.19",
-  "notes": "Smarter TMDB search (biggest studios first, with their number of titles). Rows you add show everything your provider has. Browsing the left Library list no longer moves the rows.",
+  "versionCode": 51,
+  "versionName": "0.9.20",
+  "notes": "Refresh button beside \"Library\" (Home and Family). TMDB search: no more falling back to the rows window; fewer words tried when nothing is found.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
