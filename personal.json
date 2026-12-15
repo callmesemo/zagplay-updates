@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "0.9.29",
-  "notes": "Row logos keep their colours when they have several. New studio and channel rows.",
+  "versionCode": 61,
+  "versionName": "0.9.30",
+  "notes": "Row logos: black and dark parts made readable.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
