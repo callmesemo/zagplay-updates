@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "0.9.28",
-  "notes": "Home: logos and pictures load around the focus. French investigation documentary rows.",
+  "versionCode": 60,
+  "versionName": "0.9.29",
+  "notes": "Row logos keep their colours when they have several. New studio and channel rows.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
