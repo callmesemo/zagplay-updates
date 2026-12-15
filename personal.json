@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "0.9.33",
-  "notes": "Movies / TV shows: a Genres page (button beside the left list's title).",
+  "versionCode": 65,
+  "versionName": "0.9.34",
+  "notes": "Home: title logos come from the page's TMDB details too.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
