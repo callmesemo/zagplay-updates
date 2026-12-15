@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "0.9.30",
-  "notes": "Row logos: black and dark parts made readable.",
+  "versionCode": 62,
+  "versionName": "0.9.31",
+  "notes": "« / » on the remote move between the tabs. Family rows.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
