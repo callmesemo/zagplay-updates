@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "0.9.31",
-  "notes": "« / » on the remote move between the tabs. Family rows.",
+  "versionCode": 63,
+  "versionName": "0.9.32",
+  "notes": "Dolby / Dolby+ / DTS sound decoded by FFmpeg (the box's own decoders were silent).",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
