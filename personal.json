@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "0.9.46",
-  "notes": "Football: channel search saved per match (only new matches are searched); finished matches leave the page 15 min after the end.",
+  "versionCode": 78,
+  "versionName": "0.9.47",
+  "notes": "Football: finished matches stay (no channel after 15 min); LIVE badge with minute and Half time.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
