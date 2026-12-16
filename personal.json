@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "0.9.41",
-  "notes": "Football: Arabic commentary first (beIN AR, beIN, official broadcasters, event channels), one channel on the card (hold OK for all), Back returns to the football page.",
+  "versionCode": 73,
+  "versionName": "0.9.42",
+  "notes": "Football: clock, short channel names. Live TV: five new gradient backgrounds.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
