@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "0.9.34",
-  "notes": "Home: title logos come from the page's TMDB details too.",
+  "versionCode": 66,
+  "versionName": "0.9.35",
+  "notes": "Home opens faster (rows built as you go down). Because you watched rows. Small rows in the left list. French sound or French subtitles automatically. Genres page in Movies / TV shows. Dolby sound fixed. Coloured studio logos.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
