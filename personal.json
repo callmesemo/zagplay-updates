@@ -1,6 +1,6 @@
 {
-  "versionCode": 79,
-  "versionName": "0.9.48",
-  "notes": "Films & Series: Anime tab opens AniLife; Back from AniLife returns to ZAGPlay.",
+  "versionCode": 80,
+  "versionName": "0.9.49",
+  "notes": "Anime tab: AniLife now found on the box.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
