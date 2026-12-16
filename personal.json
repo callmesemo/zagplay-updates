@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "0.9.35",
-  "notes": "Home opens faster (rows built as you go down). Because you watched rows. Small rows in the left list. French sound or French subtitles automatically. Genres page in Movies / TV shows. Dolby sound fixed. Coloured studio logos.",
+  "versionCode": 67,
+  "versionName": "0.9.36",
+  "notes": "Because you watched rows removed. Rows settings open at once.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
