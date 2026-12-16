@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "0.9.40",
-  "notes": "Football: smarter channel search (event channels, Arabic guides, descriptions, later kick-offs), 'Likely on' broadcasters, hold OK to choose a channel.",
+  "versionCode": 72,
+  "versionName": "0.9.41",
+  "notes": "Football: Arabic commentary first (beIN AR, beIN, official broadcasters, event channels), one channel on the card (hold OK for all), Back returns to the football page.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
