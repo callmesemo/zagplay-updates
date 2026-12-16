@@ -1,6 +1,6 @@
 {
-  "versionCode": 68,
-  "versionName": "0.9.37",
-  "notes": "Fixes: rows no longer vanish, settings saved safely, films retry after a network hiccup, external players come back to ZAGPlay.",
+  "versionCode": 69,
+  "versionName": "0.9.38",
+  "notes": "Live TV: Football today page. Player: two zoom steps for burned-in black bars.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
