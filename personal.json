@@ -1,6 +1,6 @@
 {
-  "versionCode": 78,
-  "versionName": "0.9.47",
-  "notes": "Football: finished matches stay (no channel after 15 min); LIVE badge with minute and Half time.",
+  "versionCode": 79,
+  "versionName": "0.9.48",
+  "notes": "Films & Series: Anime tab opens AniLife; Back from AniLife returns to ZAGPlay.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
