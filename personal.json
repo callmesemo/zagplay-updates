@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "0.9.45",
-  "notes": "Live TV: Films & Series and Football buttons on cards.",
+  "versionCode": 77,
+  "versionName": "0.9.46",
+  "notes": "Football: channel search saved per match (only new matches are searched); finished matches leave the page 15 min after the end.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
