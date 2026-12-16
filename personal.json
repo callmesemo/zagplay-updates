@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "0.9.36",
-  "notes": "Because you watched rows removed. Rows settings open at once.",
+  "versionCode": 68,
+  "versionName": "0.9.37",
+  "notes": "Fixes: rows no longer vanish, settings saved safely, films retry after a network hiccup, external players come back to ZAGPlay.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
