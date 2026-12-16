@@ -1,6 +1,6 @@
 {
-  "versionCode": 70,
-  "versionName": "0.9.39",
-  "notes": "Football page: cups, Intercontinental Cup, Saudi Pro League and Botola Pro.",
+  "versionCode": 71,
+  "versionName": "0.9.40",
+  "notes": "Football: smarter channel search (event channels, Arabic guides, descriptions, later kick-offs), 'Likely on' broadcasters, hold OK to choose a channel.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
