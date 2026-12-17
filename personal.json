@@ -1,6 +1,6 @@
 {
-  "versionCode": 82,
-  "versionName": "0.9.51",
-  "notes": "Football: best quality of each channel only; Arabic commentary first, big sports channels next, live event channels last.",
+  "versionCode": 83,
+  "versionName": "0.9.52",
+  "notes": "Live player: Match channels button (from a football match on several channels) with a right panel to switch.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
