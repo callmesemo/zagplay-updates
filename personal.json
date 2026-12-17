@@ -1,6 +1,6 @@
 {
-  "versionCode": 83,
-  "versionName": "0.9.52",
-  "notes": "Live player: Match channels button (from a football match on several channels) with a right panel to switch.",
+  "versionCode": 84,
+  "versionName": "0.9.53",
+  "notes": "Football: beIN Arabic searched first, competition on air at kick-off used; Live player: channel list stays open until Back.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
