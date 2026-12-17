@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "0.9.49",
-  "notes": "Anime tab: AniLife now found on the box.",
+  "versionCode": 81,
+  "versionName": "0.9.50",
+  "notes": "Football: cards fade at the bottom; one channel per match at a time; stricter channel matching.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
