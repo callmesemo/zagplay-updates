@@ -1,6 +1,6 @@
 {
-  "versionCode": 81,
-  "versionName": "0.9.50",
-  "notes": "Football: cards fade at the bottom; one channel per match at a time; stricter channel matching.",
+  "versionCode": 82,
+  "versionName": "0.9.51",
+  "notes": "Football: best quality of each channel only; Arabic commentary first, big sports channels next, live event channels last.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
