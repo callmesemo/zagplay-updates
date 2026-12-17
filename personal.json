@@ -1,6 +1,6 @@
 {
-  "versionCode": 88,
-  "versionName": "0.9.57",
-  "notes": "Football: beIN Arabic found (games under way, other spellings), shorter event channel names; Live player list stays open.",
+  "versionCode": 90,
+  "versionName": "0.9.59",
+  "notes": "Football: RAW beIN channels found and chosen first; quality shown next to the channel.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
