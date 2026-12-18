@@ -1,6 +1,6 @@
 {
-  "versionCode": 100,
-  "versionName": "0.9.69",
-  "notes": "Film page: no length card (it is on the Play button).",
+  "versionCode": 101,
+  "versionName": "0.9.70",
+  "notes": "Film & series pages: From the start and External player look like the Play button.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
