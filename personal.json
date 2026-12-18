@@ -1,6 +1,6 @@
 {
-  "versionCode": 92,
-  "versionName": "0.9.61",
-  "notes": "Film & series pages: new row of connected films and series (other parts, spin-offs, same world) in story order; missing ones dimmed.",
+  "versionCode": 93,
+  "versionName": "0.9.62",
+  "notes": "Film & series pages: the connected row is now called Same Universe.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
