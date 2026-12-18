@@ -1,6 +1,6 @@
 {
-  "versionCode": 93,
-  "versionName": "0.9.62",
-  "notes": "Film & series pages: the connected row is now called Same Universe.",
+  "versionCode": 94,
+  "versionName": "0.9.63",
+  "notes": "Same Universe: complete worlds (faster Wikidata lookups), Film / Series badges. Similar row shows posters.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
