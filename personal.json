@@ -1,6 +1,6 @@
 {
-  "versionCode": 104,
-  "versionName": "0.9.73",
-  "notes": "Football: your Sports category always searched, beIN non-sports channels left out. New categories: Psychological, T\u00e9l\u00e9-r\u00e9alit\u00e9, TV Programs.",
+  "versionCode": 105,
+  "versionName": "0.9.74",
+  "notes": "TV Programs category removed (same as Reality).",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
