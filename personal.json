@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "0.9.59",
-  "notes": "Football: RAW beIN channels found and chosen first; quality shown next to the channel.",
+  "versionCode": 91,
+  "versionName": "0.9.60",
+  "notes": "Player: frame rate, 10-bit, codec, Dolby Vision profile and bitrate cards; 1080p label fixed for wide films.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
