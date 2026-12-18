@@ -1,6 +1,6 @@
 {
-  "versionCode": 91,
-  "versionName": "0.9.60",
-  "notes": "Player: frame rate, 10-bit, codec, Dolby Vision profile and bitrate cards; 1080p label fixed for wide films.",
+  "versionCode": 92,
+  "versionName": "0.9.61",
+  "notes": "Film & series pages: new row of connected films and series (other parts, spin-offs, same world) in story order; missing ones dimmed.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
