@@ -1,6 +1,6 @@
 {
-  "versionCode": 95,
-  "versionName": "0.9.64",
-  "notes": "Same Universe works again (Wikidata accepted the app's requests); source cards always show their title.",
+  "versionCode": 96,
+  "versionName": "0.9.65",
+  "notes": "Same Universe: clapperboard / TV badges, and each card shows the same picture as Home.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
