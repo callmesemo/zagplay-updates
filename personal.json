@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "0.9.74",
-  "notes": "TV Programs category removed (same as Reality).",
+  "versionCode": 106,
+  "versionName": "0.9.75",
+  "notes": "Player: softer grey cards; year and genres in the same card shape.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
