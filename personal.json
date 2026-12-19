@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "0.9.84",
-  "notes": "Football: your SPORTS channels first, then Arabic commentary (each league's official Arabic broadcaster), popular channels, then live events.",
+  "versionCode": 116,
+  "versionName": "0.9.85",
+  "notes": "Live TV: channels already in one of your categories show the In My list mark, in soft blue.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
