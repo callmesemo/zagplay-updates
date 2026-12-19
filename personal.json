@@ -1,6 +1,6 @@
 {
-  "versionCode": 120,
-  "versionName": "0.9.89",
-  "notes": "Football: a channel shows one game at a time. Games at the same time share the likely channels; the biggest game gets MBC Action.",
+  "versionCode": 121,
+  "versionName": "0.9.90",
+  "notes": "New DC COMICS card on film and series pages.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
