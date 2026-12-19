@@ -1,6 +1,6 @@
 {
-  "versionCode": 113,
-  "versionName": "0.9.82",
-  "notes": "Changing the sound language in a film or episode no longer freezes the picture (4K files).",
+  "versionCode": 114,
+  "versionName": "0.9.83",
+  "notes": "Episode titles in English. Changing the sound restarts cleanly from the same moment.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
