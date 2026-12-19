@@ -1,6 +1,6 @@
 {
-  "versionCode": 106,
-  "versionName": "0.9.75",
-  "notes": "Player: softer grey cards; year and genres in the same card shape.",
+  "versionCode": 107,
+  "versionName": "0.9.76",
+  "notes": "Glass cards on Home and in the player; genres always in English.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
