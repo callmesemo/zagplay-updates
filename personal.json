@@ -1,6 +1,6 @@
 {
-  "versionCode": 107,
-  "versionName": "0.9.76",
-  "notes": "Glass cards on Home and in the player; genres always in English.",
+  "versionCode": 108,
+  "versionName": "0.9.77",
+  "notes": "Cards on Home and in the player: flat, a little see-through.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
