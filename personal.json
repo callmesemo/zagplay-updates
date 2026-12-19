@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "0.9.86",
-  "notes": "The In My list mark also shows in the channel list while a channel plays.",
+  "versionCode": 119,
+  "versionName": "0.9.88",
+  "notes": "Football: MBC Action (Arabic commentary) now comes first for the Bundesliga.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
