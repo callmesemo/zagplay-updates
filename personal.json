@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "0.9.81",
-  "notes": "Ratings on film and series pages are smaller, and the Metacritic score is easier to read.",
+  "versionCode": 113,
+  "versionName": "0.9.82",
+  "notes": "Changing the sound language in a film or episode no longer freezes the picture (4K files).",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
