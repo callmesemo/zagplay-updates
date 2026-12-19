@@ -1,6 +1,6 @@
 {
-  "versionCode": 114,
-  "versionName": "0.9.83",
-  "notes": "Episode titles in English. Changing the sound restarts cleanly from the same moment.",
+  "versionCode": 115,
+  "versionName": "0.9.84",
+  "notes": "Football: your SPORTS channels first, then Arabic commentary (each league's official Arabic broadcaster), popular channels, then live events.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
