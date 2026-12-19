@@ -1,6 +1,6 @@
 {
-  "versionCode": 109,
-  "versionName": "0.9.78",
-  "notes": "Home: smaller cards.",
+  "versionCode": 111,
+  "versionName": "0.9.80",
+  "notes": "Film and series pages: IMDb, Rotten Tomatoes, Metacritic and Letterboxd scores beside TMDB (add your MDBList key in Settings > Ratings key). New DC COMICS card.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
