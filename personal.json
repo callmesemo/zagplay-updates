@@ -1,6 +1,6 @@
 {
-  "versionCode": 121,
-  "versionName": "0.9.90",
-  "notes": "New DC COMICS card on film and series pages.",
+  "versionCode": 123,
+  "versionName": "0.9.92",
+  "notes": "Football: AR| FOOTBALL 8K PPV channels count as Arabic commentary, after the official broadcasters. Live TV: ⟳ finds more sources without mixing languages, and offers to merge the same channel twice in your category. Press Reload the channel lists once.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
