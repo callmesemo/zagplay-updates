@@ -1,6 +1,6 @@
 {
-  "versionCode": 123,
-  "versionName": "0.9.92",
-  "notes": "Football: AR| FOOTBALL 8K PPV channels count as Arabic commentary, after the official broadcasters. Live TV: ⟳ finds more sources without mixing languages, and offers to merge the same channel twice in your category. Press Reload the channel lists once.",
+  "versionCode": 124,
+  "versionName": "0.9.93",
+  "notes": "The ★ is now (TMDB + IMDb) / 2 (each needs 50 votes; one alone if only one counts). The provider's rating is gone. IMDb's scores come once a day in the background; TMDB's fill in as you browse. A very big series no longer crashes its page.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
