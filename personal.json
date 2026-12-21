@@ -1,6 +1,6 @@
 {
-  "versionCode": 130,
-  "versionName": "0.9.99",
-  "notes": "Badges always the same size, under the name and year in the libraries, none in the Trending rows. Rows built from TMDB lists play the best copy your provider has (4K, HDR, Dolby first).",
+  "versionCode": 131,
+  "versionName": "0.9.100",
+  "notes": "An episode's length now sits at the bottom left of its picture.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
