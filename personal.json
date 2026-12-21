@@ -1,6 +1,6 @@
 {
-  "versionCode": 125,
-  "versionName": "0.9.94",
-  "notes": "Every poster gets a ★ ((TMDB + IMDb) / 2, or the one there is). Cards show the original title and its poster, not the provider's translation. ESPANA SERIES 4K HDR DOLBY VISION uses TMDB's posters. Same Universe: The Lion King films with Mufasa, franchise titles for unconnected series, TMDB's picture when one fails.",
+  "versionCode": 126,
+  "versionName": "0.9.95",
+  "notes": "Same Universe: closed groups. Casino Royale shows only Daniel Craig's Bond films, and the other Bond films no longer show them. The Lion King (1994) and the 2019 remake with Mufasa are two separate rows. A title connected to nothing has an empty row. Saved rows rebuild by themselves when the lists change.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
