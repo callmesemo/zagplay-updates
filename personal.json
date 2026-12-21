@@ -1,6 +1,6 @@
 {
-  "versionCode": 141,
-  "versionName": "0.9.110",
-  "notes": "Bolder text on the light age cards (All ages, 14+ to 16+). A new HDR10 / HDR10+ card on title pages: dark with a spectrum rim and fan, clearly apart from the pink HDR card.",
+  "versionCode": 142,
+  "versionName": "0.9.111",
+  "notes": "Live TV: a channel you rename to exactly the name of another channel in your category now merges with it on ⟳, even when they come from categories of different languages.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
