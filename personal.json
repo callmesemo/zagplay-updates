@@ -1,6 +1,6 @@
 {
-  "versionCode": 139,
-  "versionName": "0.9.108",
-  "notes": "Arabic titles stay in Arabic. Every category in the Movies and TV Shows left list. On Home, My Movies / My TV Shows open Home's library. Universes: arrow buttons and the « » keys to change universe, franchise logos from Wikipedia (DC, Wizarding World, MonsterVerse). HDR10+ card on posters. A new, readable Anime card.",
+  "versionCode": 140,
+  "versionName": "0.9.109",
+  "notes": "The HDR10+ card in its black version, on posters and in the player when it detects HDR10. HLG shows as HLG.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
