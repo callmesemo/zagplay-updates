@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "versionName": "0.9.95",
-  "notes": "Same Universe: closed groups. Casino Royale shows only Daniel Craig's Bond films, and the other Bond films no longer show them. The Lion King (1994) and the 2019 remake with Mufasa are two separate rows. A title connected to nothing has an empty row. Saved rows rebuild by themselves when the lists change.",
+  "versionCode": 127,
+  "versionName": "0.9.96",
+  "notes": "Episodes show how long they are (what is left of a started one, in gold). Timon & Pumbaa joins The Lion King (1994) in Same Universe. New DC Comics card.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
