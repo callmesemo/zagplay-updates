@@ -1,6 +1,6 @@
 {
-  "versionCode": 134,
-  "versionName": "0.9.103",
-  "notes": "Leagues & cups button on the football page: add or remove competitions. Time-of-year row after every trending row, with its own icon. New Arabic, All ages and 16+ cards. A lighter font on the Play buttons.",
+  "versionCode": 135,
+  "versionName": "0.9.104",
+  "notes": "Universes: 20 worlds (Marvel, Star Wars, DC, Middle-earth, Wizarding World, Bond…) in story order, from a row on Home or the first card of Same Universe. Leagues & cups button on the football page. New Arabic, All ages and 16+ cards; a lighter Play font; the time-of-year row after every trending row, with its icon.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
