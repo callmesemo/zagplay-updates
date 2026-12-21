@@ -1,6 +1,6 @@
 {
-  "versionCode": 136,
-  "versionName": "0.9.105",
-  "notes": "Every Universe has its logo (above the row on Home and at the top of its page; the cards stay clean) and a ★ on each title. Your Arabic and Anime cards. PLAY in capitals. Letterboxd's own dots. White icons for the time-of-year row.",
+  "versionCode": 138,
+  "versionName": "0.9.107",
+  "notes": "Universes: switch between story order and release date (▲ to the bar at the top), the selected title's logo and summary, ★ in the header only, franchise logos only (otherwise the name in capitals), logos on Home's cards. Classic Bond removed. Your new Anime card.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
