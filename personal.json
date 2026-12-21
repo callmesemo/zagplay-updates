@@ -1,6 +1,6 @@
 {
-  "versionCode": 127,
-  "versionName": "0.9.96",
-  "notes": "Episodes show how long they are (what is left of a started one, in gold). Timon & Pumbaa joins The Lion King (1994) in Same Universe. New DC Comics card.",
+  "versionCode": 129,
+  "versionName": "0.9.98",
+  "notes": "Posters and backgrounds come from TMDB first (the provider's when TMDB has none). 4K, HDR and Dolby badges appear under the card you are on, from its category. Episodes show their length.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
