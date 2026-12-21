@@ -1,6 +1,6 @@
 {
-  "versionCode": 140,
-  "versionName": "0.9.109",
-  "notes": "The HDR10+ card in its black version, on posters and in the player when it detects HDR10. HLG shows as HLG.",
+  "versionCode": 141,
+  "versionName": "0.9.110",
+  "notes": "Bolder text on the light age cards (All ages, 14+ to 16+). A new HDR10 / HDR10+ card on title pages: dark with a spectrum rim and fan, clearly apart from the pink HDR card.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
