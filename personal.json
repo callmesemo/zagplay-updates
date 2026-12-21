@@ -1,6 +1,6 @@
 {
-  "versionCode": 124,
-  "versionName": "0.9.93",
-  "notes": "The ★ is now (TMDB + IMDb) / 2 (each needs 50 votes; one alone if only one counts). The provider's rating is gone. IMDb's scores come once a day in the background; TMDB's fill in as you browse. A very big series no longer crashes its page.",
+  "versionCode": 125,
+  "versionName": "0.9.94",
+  "notes": "Every poster gets a ★ ((TMDB + IMDb) / 2, or the one there is). Cards show the original title and its poster, not the provider's translation. ESPANA SERIES 4K HDR DOLBY VISION uses TMDB's posters. Same Universe: The Lion King films with Mufasa, franchise titles for unconnected series, TMDB's picture when one fails.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
