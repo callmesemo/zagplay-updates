@@ -1,6 +1,6 @@
 {
-  "versionCode": 138,
-  "versionName": "0.9.107",
-  "notes": "Universes: switch between story order and release date (▲ to the bar at the top), the selected title's logo and summary, ★ in the header only, franchise logos only (otherwise the name in capitals), logos on Home's cards. Classic Bond removed. Your new Anime card.",
+  "versionCode": 139,
+  "versionName": "0.9.108",
+  "notes": "Arabic titles stay in Arabic. Every category in the Movies and TV Shows left list. On Home, My Movies / My TV Shows open Home's library. Universes: arrow buttons and the « » keys to change universe, franchise logos from Wikipedia (DC, Wizarding World, MonsterVerse). HDR10+ card on posters. A new, readable Anime card.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
