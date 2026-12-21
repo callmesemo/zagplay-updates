@@ -1,6 +1,6 @@
 {
-  "versionCode": 135,
-  "versionName": "0.9.104",
-  "notes": "Universes: 20 worlds (Marvel, Star Wars, DC, Middle-earth, Wizarding World, Bond…) in story order, from a row on Home or the first card of Same Universe. Leagues & cups button on the football page. New Arabic, All ages and 16+ cards; a lighter Play font; the time-of-year row after every trending row, with its icon.",
+  "versionCode": 136,
+  "versionName": "0.9.105",
+  "notes": "Every Universe has its logo (above the row on Home and at the top of its page; the cards stay clean) and a ★ on each title. Your Arabic and Anime cards. PLAY in capitals. Letterboxd's own dots. White icons for the time-of-year row.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
