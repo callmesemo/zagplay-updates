@@ -1,6 +1,6 @@
 {
-  "versionCode": 129,
-  "versionName": "0.9.98",
-  "notes": "Posters and backgrounds come from TMDB first (the provider's when TMDB has none). 4K, HDR and Dolby badges appear under the card you are on, from its category. Episodes show their length.",
+  "versionCode": 130,
+  "versionName": "0.9.99",
+  "notes": "Badges always the same size, under the name and year in the libraries, none in the Trending rows. Rows built from TMDB lists play the best copy your provider has (4K, HDR, Dolby first).",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
