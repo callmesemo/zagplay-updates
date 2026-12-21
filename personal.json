@@ -1,6 +1,6 @@
 {
-  "versionCode": 131,
-  "versionName": "0.9.100",
-  "notes": "An episode's length now sits at the bottom left of its picture.",
+  "versionCode": 132,
+  "versionName": "0.9.101",
+  "notes": "Each series and film remembers the sound and subtitles you chose. A row for this time of year (now Christmas; Ramadan, Halloween and summer in their time) after Trending, titled by TMDB.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
