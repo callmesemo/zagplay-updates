@@ -1,6 +1,6 @@
 {
-  "versionCode": 150,
-  "versionName": "0.9.119",
-  "notes": "New TV LIVE logo, Appearance in Settings with header styles, Football buttons on the right, logo search with your own words (Universes and Live TV)",
+  "versionCode": 151,
+  "versionName": "0.9.120",
+  "notes": "Fix: Settings > Appearance > Header style no longer closes the app",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
