@@ -1,6 +1,6 @@
 {
-  "versionCode": 145,
-  "versionName": "0.9.114",
-  "notes": "Live TV: Enhance (test) for small channels (under 580 lines). On the channel card press ▼, then OK on Enhance: Off → Soft → Strong. Also: Back while a channel is connecting closes it for good (no second sound).",
+  "versionCode": 146,
+  "versionName": "0.9.115",
+  "notes": "Live TV: a Picture button on the channel card (Fit, Fill, Original, kept for every channel). Enhance (test): stronger, a Compare mode (left enhanced, right normal) and the size it shows at.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
