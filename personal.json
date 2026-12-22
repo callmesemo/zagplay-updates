@@ -1,6 +1,6 @@
 {
-  "versionCode": 143,
-  "versionName": "0.9.112",
-  "notes": "Logo search: new sources, Wikipedia (the channel's own article) and Wikimedia Commons. Logos from Wikimedia now load, and logos that fail no longer show as empty tiles.",
+  "versionCode": 144,
+  "versionName": "0.9.113",
+  "notes": "Live TV: Back while a channel is still connecting closes it for good. No second sound in the background, and no hidden player left running.",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
