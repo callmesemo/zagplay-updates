@@ -1,6 +1,6 @@
 {
-  "versionCode": 146,
-  "versionName": "0.9.115",
-  "notes": "Live TV: a Picture button on the channel card (Fit, Fill, Original, kept for every channel). Enhance (test): stronger, a Compare mode (left enhanced, right normal) and the size it shows at.",
+  "versionCode": 147,
+  "versionName": "0.9.116",
+  "notes": "Enhance (test): new modes Enhance (FSR) and Anime (Anime4K), no more coloured lines, Fit / Fill / Original work with it on, new Picture icon",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
