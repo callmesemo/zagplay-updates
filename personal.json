@@ -1,6 +1,6 @@
 {
-  "versionCode": 151,
-  "versionName": "0.9.120",
-  "notes": "Fix: Settings > Appearance > Header style no longer closes the app",
+  "versionCode": 152,
+  "versionName": "0.9.121",
+  "notes": "Settings in categories with new icons, add / change / delete universes (Settings > Content), new Movies icon on the rows",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
