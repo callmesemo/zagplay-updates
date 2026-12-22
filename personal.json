@@ -1,6 +1,6 @@
 {
-  "versionCode": 148,
-  "versionName": "0.9.117",
-  "notes": "Football today: Refresh button, Liga Portugal renamed (was Primeira Liga) and no longer guessed on beIN",
+  "versionCode": 149,
+  "versionName": "0.9.118",
+  "notes": "Football today: choose the channels for each league, all sports categories searched, honest \"Not confirmed\" results, new icon buttons",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
