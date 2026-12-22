@@ -1,6 +1,6 @@
 {
-  "versionCode": 144,
-  "versionName": "0.9.113",
-  "notes": "Live TV: Back while a channel is still connecting closes it for good. No second sound in the background, and no hidden player left running.",
+  "versionCode": 145,
+  "versionName": "0.9.114",
+  "notes": "Live TV: Enhance (test) for small channels (under 580 lines). On the channel card press ▼, then OK on Enhance: Off → Soft → Strong. Also: Back while a channel is connecting closes it for good (no second sound).",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
