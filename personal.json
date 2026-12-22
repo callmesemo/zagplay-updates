@@ -1,6 +1,6 @@
 {
-  "versionCode": 147,
-  "versionName": "0.9.116",
-  "notes": "Enhance (test): new modes Enhance (FSR) and Anime (Anime4K), no more coloured lines, Fit / Fill / Original work with it on, new Picture icon",
+  "versionCode": 148,
+  "versionName": "0.9.117",
+  "notes": "Football today: Refresh button, Liga Portugal renamed (was Primeira Liga) and no longer guessed on beIN",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
