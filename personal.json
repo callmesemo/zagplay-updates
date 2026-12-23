@@ -1,6 +1,6 @@
 {
-  "versionCode": 155,
-  "versionName": "0.9.124",
-  "notes": "Film and series pages: new movie icon, and only The whole story when the title is in a universe. Also: info bar buttons, calmer Live TV icons, smaller update button, Ribbon flat",
+  "versionCode": 156,
+  "versionName": "0.9.125",
+  "notes": "Info bar: clearer sound and subtitle icons, the mark of your categories. New Move up / down icons. Settings > Content > Adult content (hidden by default)",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
