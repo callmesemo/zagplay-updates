@@ -1,6 +1,6 @@
 {
-  "versionCode": 154,
-  "versionName": "0.9.123",
-  "notes": "Info bar buttons as wide as their text, calmer icons in the Live TV panel, smaller update button, Ribbon flat icon style",
+  "versionCode": 155,
+  "versionName": "0.9.124",
+  "notes": "Film and series pages: new movie icon, and only The whole story when the title is in a universe. Also: info bar buttons, calmer Live TV icons, smaller update button, Ribbon flat",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
