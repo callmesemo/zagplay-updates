@@ -1,6 +1,6 @@
 {
-  "versionCode": 153,
-  "versionName": "0.9.122",
-  "notes": "Icon styles (Duo, Ribbon, Neon, Liquid glass), new Universe buttons, new TV LIVE card, order of the universes and of their story, account and keys in one window",
+  "versionCode": 154,
+  "versionName": "0.9.123",
+  "notes": "Info bar buttons as wide as their text, calmer icons in the Live TV panel, smaller update button, Ribbon flat icon style",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
