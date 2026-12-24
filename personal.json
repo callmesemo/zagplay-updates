@@ -1,6 +1,6 @@
 {
-  "versionCode": 157,
-  "versionName": "0.9.126",
-  "notes": "Universe page: settings button and background picture. New icon styles: Gradient, Ice, Duo. Account & keys in separate windows. Settings > App: Refresh the app, Restart the app",
+  "versionCode": 158,
+  "versionName": "0.9.127",
+  "notes": "Home shows your changes at once. Universe settings: logo and description. Settings > Player & channels: Test two streams",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
