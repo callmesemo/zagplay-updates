@@ -1,6 +1,6 @@
 {
-  "versionCode": 162,
-  "versionName": "0.9.131",
-  "notes": "Sound from other sources: in the player (Audio) or on the film page. Aurora, Cutout and Gradient icons changed",
+  "versionCode": 163,
+  "versionName": "0.9.132",
+  "notes": "Dolby Vision copies: their HDR10 picture is played. No picture: choose another copy from the same place. New SOUND button",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
