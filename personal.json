@@ -1,6 +1,6 @@
 {
-  "versionCode": 156,
-  "versionName": "0.9.125",
-  "notes": "Info bar: clearer sound and subtitle icons, the mark of your categories. New Move up / down icons. Settings > Content > Adult content (hidden by default)",
+  "versionCode": 157,
+  "versionName": "0.9.126",
+  "notes": "Universe page: settings button and background picture. New icon styles: Gradient, Ice, Duo. Account & keys in separate windows. Settings > App: Refresh the app, Restart the app",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
