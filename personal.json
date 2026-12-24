@@ -1,6 +1,6 @@
 {
-  "versionCode": 161,
-  "versionName": "0.9.130",
-  "notes": "New icon style: Geometric (white circles, squares and triangles)",
+  "versionCode": 162,
+  "versionName": "0.9.131",
+  "notes": "Sound from other sources: in the player (Audio) or on the film page. Aurora, Cutout and Gradient icons changed",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
