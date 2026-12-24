@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "0.9.134",
-  "notes": "Live TV: channel preview (Settings, Player & channels). Header style Icons + name. Prepared sounds list. Updates now install at full speed",
+  "versionCode": 166,
+  "versionName": "0.9.135",
+  "notes": "Live TV: the preview panel is laid out again",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.134.dm"
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.135.dm"
 }
