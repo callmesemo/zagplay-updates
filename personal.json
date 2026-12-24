@@ -1,6 +1,6 @@
 {
-  "versionCode": 159,
-  "versionName": "0.9.128",
-  "notes": "New icon styles: Crystal, Möbius, Eclipse, Cutout, Aurora. Original is now solid white. Descriptions are no longer cut at the bottom",
+  "versionCode": 160,
+  "versionName": "0.9.129",
+  "notes": "New modern white icons (Original). Icon style: the window stays open so you can try them all",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk"
 }
