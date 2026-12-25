@@ -1,7 +1,7 @@
 {
-  "versionCode": 166,
-  "versionName": "0.9.135",
-  "notes": "Live TV: the preview panel is laid out again",
+  "versionCode": 167,
+  "versionName": "0.9.136",
+  "notes": "Clearer page buttons. Live TV: Back stops the preview, OK on its card opens it full screen",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.135.dm"
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.136.dm"
 }
