@@ -1,7 +1,7 @@
 {
-  "versionCode": 169,
-  "versionName": "0.9.138",
-  "notes": "Live TV: now playing card, Back after Show category, search categories. Settings stay open",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.138.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.138.dm"
+  "versionCode": 170,
+  "versionName": "0.9.139",
+  "notes": "Live TV: five new backgrounds, lighter hint, new card font",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.139.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.139.dm"
 }
