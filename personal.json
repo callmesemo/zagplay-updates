@@ -1,7 +1,7 @@
 {
-  "versionCode": 168,
-  "versionName": "0.9.137",
-  "notes": "Stability: a source that keeps dropping gives way to the next one, and more fixes",
+  "versionCode": 169,
+  "versionName": "0.9.138",
+  "notes": "Live TV: now playing card, Back after Show category, search categories. Settings stay open",
   "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.137.dm"
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.138.dm"
 }
