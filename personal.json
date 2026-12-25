@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "0.9.140",
-  "notes": "Live TV: seven new backgrounds, and a slight blur you can turn on",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.140.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.140.dm"
+  "versionCode": 172,
+  "versionName": "0.9.141",
+  "notes": "Live TV: the channel name under the preview uses the description font, in bold",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.141.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.141.dm"
 }
