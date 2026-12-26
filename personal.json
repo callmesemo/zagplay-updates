@@ -1,7 +1,7 @@
 {
-  "versionCode": 172,
-  "versionName": "0.9.141",
-  "notes": "Live TV: the channel name under the preview uses the description font, in bold",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.141.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.141.dm"
+  "versionCode": 173,
+  "versionName": "0.9.142",
+  "notes": "Universe page: new mark on watched posters, Film or Series icon. Live TV: the bar under the preview is aligned and shows the source",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.142.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.142.dm"
 }
