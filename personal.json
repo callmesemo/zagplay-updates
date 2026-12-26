@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "0.9.145",
-  "notes": "Home shows soft shapes while it loads. From 0.9.144: new Settings page, Backup & Restore, clearer wording, Watch Again icon with undo",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.145.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.145.dm"
+  "versionCode": 177,
+  "versionName": "0.9.146",
+  "notes": "Empty pages (My List, Home, Live TV) say what they are for and have a button to start. From 0.9.145: Home shows soft shapes while it loads",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.146.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.146.dm"
 }
