@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "0.9.143",
-  "notes": "Universe page: Watch again resets all the titles; series are marked when all their episodes are watched. Live TV: the bar under the preview shows the real quality",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.143.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.143.dm"
+  "versionCode": 175,
+  "versionName": "0.9.144",
+  "notes": "New Settings page with clear names and descriptions, Backup & Restore, consistent wording in the whole app. Universe page: Watch Again is an icon, and can be undone",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.144.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.144.dm"
 }
