@@ -1,7 +1,7 @@
 {
-  "versionCode": 175,
-  "versionName": "0.9.144",
-  "notes": "New Settings page with clear names and descriptions, Backup & Restore, consistent wording in the whole app. Universe page: Watch Again is an icon, and can be undone",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.144.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.144.dm"
+  "versionCode": 176,
+  "versionName": "0.9.145",
+  "notes": "Home shows soft shapes while it loads. From 0.9.144: new Settings page, Backup & Restore, clearer wording, Watch Again icon with undo",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.145.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.145.dm"
 }
