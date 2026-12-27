@@ -1,7 +1,7 @@
 {
-  "versionCode": 181,
-  "versionName": "0.9.150",
-  "notes": "New HDR10+ logo on posters and in the player, 8K logo on posters. Long category names always show. Rewind and fast forward move along the header in Live TV and Football too.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.150.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.150.dm"
+  "versionCode": 182,
+  "versionName": "0.9.151",
+  "notes": "The quality cards are back at their old size and never pass the poster. 8K has its own long card, so it is not mistaken for 4K.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.151.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.151.dm"
 }
