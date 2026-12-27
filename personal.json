@@ -1,7 +1,7 @@
 {
-  "versionCode": 179,
-  "versionName": "0.9.148",
-  "notes": "Settings > Content > Rows: every category of your provider, to show, hide or move, adult ones too. The library updates by itself once a day",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.148.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.148.dm"
+  "versionCode": 180,
+  "versionName": "0.9.149",
+  "notes": "Update Info on movie and series pages: fixes wrong details, and lets you choose the right title. Age shield: Denmark first. New App and update icons. The loading wheel has a clean background.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.149.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.149.dm"
 }
