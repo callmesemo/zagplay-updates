@@ -1,7 +1,7 @@
 {
-  "versionCode": 184,
-  "versionName": "0.9.153",
-  "notes": "The player tells HDR and HDR10+ apart, and what it finds (4K, HDR, HDR10+, Dolby) also goes on the page and the poster. Episode ratings stand at the end of the line.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.153.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.153.dm"
+  "versionCode": 185,
+  "versionName": "0.9.154",
+  "notes": "The episode rating is now a card on the picture, next to the minutes.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.154.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.154.dm"
 }
