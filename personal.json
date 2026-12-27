@@ -1,7 +1,7 @@
 {
-  "versionCode": 180,
-  "versionName": "0.9.149",
-  "notes": "Update Info on movie and series pages: fixes wrong details, and lets you choose the right title. Age shield: Denmark first. New App and update icons. The loading wheel has a clean background.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.149.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.149.dm"
+  "versionCode": 181,
+  "versionName": "0.9.150",
+  "notes": "New HDR10+ logo on posters and in the player, 8K logo on posters. Long category names always show. Rewind and fast forward move along the header in Live TV and Football too.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.150.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.150.dm"
 }
