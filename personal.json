@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "0.9.151",
-  "notes": "The quality cards are back at their old size and never pass the poster. 8K has its own long card, so it is not mistaken for 4K.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.151.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.151.dm"
+  "versionCode": 183,
+  "versionName": "0.9.152",
+  "notes": "Series: a white star with the rating after each episode title, and every episode you did not finish shows how many minutes are left.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.152.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.152.dm"
 }
