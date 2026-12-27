@@ -1,7 +1,7 @@
 {
-  "versionCode": 178,
-  "versionName": "0.9.147",
-  "notes": "A simple loading wheel. Settings shows the page behind it, blurred. Live TV logo with a soft shadow. Slow posters come from TMDB after 3 seconds. 8K categories show their movies",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.147.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.147.dm"
+  "versionCode": 179,
+  "versionName": "0.9.148",
+  "notes": "Settings > Content > Rows: every category of your provider, to show, hide or move, adult ones too. The library updates by itself once a day",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.148.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.148.dm"
 }
