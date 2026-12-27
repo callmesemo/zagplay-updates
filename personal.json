@@ -1,7 +1,7 @@
 {
-  "versionCode": 183,
-  "versionName": "0.9.152",
-  "notes": "Series: a white star with the rating after each episode title, and every episode you did not finish shows how many minutes are left.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.152.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.152.dm"
+  "versionCode": 184,
+  "versionName": "0.9.153",
+  "notes": "The player tells HDR and HDR10+ apart, and what it finds (4K, HDR, HDR10+, Dolby) also goes on the page and the poster. Episode ratings stand at the end of the line.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.153.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.153.dm"
 }
