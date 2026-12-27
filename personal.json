@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "0.9.146",
-  "notes": "Empty pages (My List, Home, Live TV) say what they are for and have a button to start. From 0.9.145: Home shows soft shapes while it loads",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.146.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.146.dm"
+  "versionCode": 178,
+  "versionName": "0.9.147",
+  "notes": "A simple loading wheel. Settings shows the page behind it, blurred. Live TV logo with a soft shadow. Slow posters come from TMDB after 3 seconds. 8K categories show their movies",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.147.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.147.dm"
 }
