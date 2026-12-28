@@ -1,7 +1,7 @@
 {
-  "versionCode": 188,
-  "versionName": "0.9.157",
-  "notes": "New studio cards from the real logos. One card for each brand and each language. Arabic and anime cards cleaned up.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.157.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.157.dm"
+  "versionCode": 189,
+  "versionName": "0.9.158",
+  "notes": "New cards: Anime, Arabic, Batman, DC Comics, DreamWorks, German, Spanish, Dutch, Greek, Adult Swim and France.tv. Useless words from the provider are gone. The Ryan Murphy row shows its name.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.158.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.158.dm"
 }
