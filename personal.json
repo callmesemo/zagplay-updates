@@ -1,7 +1,7 @@
 {
-  "versionCode": 186,
-  "versionName": "0.9.155",
-  "notes": "Long press OK on any poster: My List, Add to a Universe or Hide. Hidden titles are in Settings › Content. The Whole Story opens on the title you came from, with other connected titles next to it.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.155.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.155.dm"
+  "versionCode": 187,
+  "versionName": "0.9.156",
+  "notes": "Studio cards on movie and series pages, with your new cards. The provider's useless and repeated cards are gone.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.156.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.156.dm"
 }
