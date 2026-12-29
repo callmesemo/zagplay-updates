@@ -1,7 +1,7 @@
 {
-  "versionCode": 190,
-  "versionName": "0.9.159",
-  "notes": "Studios, cast and rating on all versions. 8K versions come first on Home and are in Other Sources. Only the provider's platform card is shown, with the brand's own studio next to it.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.159.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.159.dm"
+  "versionCode": 191,
+  "versionName": "0.9.160",
+  "notes": "Adult Check in Settings, Content: finds adult categories, channels and titles in many languages, and lets you hide or show each one. The adult filter knows many more words.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.160.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.160.dm"
 }
