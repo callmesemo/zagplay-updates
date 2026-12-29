@@ -1,7 +1,7 @@
 {
-  "versionCode": 191,
-  "versionName": "0.9.160",
-  "notes": "Adult Check in Settings, Content: finds adult categories, channels and titles in many languages, and lets you hide or show each one. The adult filter knows many more words.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.160.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.160.dm"
+  "versionCode": 192,
+  "versionName": "0.9.161",
+  "notes": "Faster lists in Movies, Series and Live TV: only what changes is drawn, big categories open at once, and holding a direction goes faster and faster.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.161.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.161.dm"
 }
