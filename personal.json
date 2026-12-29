@@ -1,7 +1,7 @@
 {
-  "versionCode": 193,
-  "versionName": "0.9.162",
-  "notes": "Hold OK on a category to flag it, lock it with a PIN code or hide it, in Movies, Series and Live TV.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.162.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.162.dm"
+  "versionCode": 194,
+  "versionName": "0.9.163",
+  "notes": "A lighter adult filter, a new mark for your categories, and the mark also in the list at the left of Home, Movies and Series.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.163.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.163.dm"
 }
