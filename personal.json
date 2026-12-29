@@ -1,7 +1,7 @@
 {
-  "versionCode": 192,
-  "versionName": "0.9.161",
-  "notes": "Faster lists in Movies, Series and Live TV: only what changes is drawn, big categories open at once, and holding a direction goes faster and faster.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.161.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.161.dm"
+  "versionCode": 193,
+  "versionName": "0.9.162",
+  "notes": "Hold OK on a category to flag it, lock it with a PIN code or hide it, in Movies, Series and Live TV.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.162.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.162.dm"
 }
