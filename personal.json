@@ -1,7 +1,7 @@
 {
-  "versionCode": 199,
-  "versionName": "0.9.168",
-  "notes": "If ZAGPlay closes by itself, it now tells you why at the next start. It also stays open when a keyboard or remote connects.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.168.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.168.dm"
+  "versionCode": 200,
+  "versionName": "0.9.169",
+  "notes": "Fixes a crash when you open a series.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.169.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.169.dm"
 }
