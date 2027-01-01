@@ -1,7 +1,7 @@
 {
-  "versionCode": 204,
-  "versionName": "0.9.173",
-  "notes": "New header style: Settings > Appearance > Page Headers > Icons + Opening Name. The icon under the remote opens and shows its name next to it.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.173.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.173.dm"
+  "versionCode": 205,
+  "versionName": "0.9.174",
+  "notes": "Same Universe: when you add a title to a universe, the other posters of the row stay in place.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.174.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.174.dm"
 }
