@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "0.9.169",
-  "notes": "Fixes a crash when you open a series.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.169.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.169.dm"
+  "versionCode": 201,
+  "versionName": "0.9.170",
+  "notes": "Search inside every library category: the number next to Sort is the button. Rating next to the year under the posters. 4K, HDR and Dolby cards for the Arabic categories.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.170.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.170.dm"
 }
