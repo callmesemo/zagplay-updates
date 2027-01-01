@@ -1,7 +1,7 @@
 {
-  "versionCode": 201,
-  "versionName": "0.9.170",
-  "notes": "Search inside every library category: the number next to Sort is the button. Rating next to the year under the posters. 4K, HDR and Dolby cards for the Arabic categories.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.170.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.170.dm"
+  "versionCode": 202,
+  "versionName": "0.9.171",
+  "notes": "The app no longer stops after a search in a big category. Show Marked Categories in the libraries. New movements: the focus slides, header icons, messages with the poster, a fan of posters for each category, Sort, the Home picture and the line of a universe.",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.171.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.171.dm"
 }
