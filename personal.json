@@ -1,7 +1,7 @@
 {
-  "versionCode": 205,
-  "versionName": "0.9.174",
-  "notes": "Same Universe: when you add a title to a universe, the other posters of the row stay in place.",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.174.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.174.dm"
+  "versionCode": 206,
+  "versionName": "0.9.175",
+  "notes": "Adding a film or series to a universe no longer freezes the app",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.175.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.175.dm"
 }
