@@ -1,7 +1,7 @@
 {
-  "versionCode": 207,
-  "versionName": "0.9.176",
-  "notes": "A ring on the titles you started in a universe, the year of each season (three looks in Settings), the director next to the actors, and the problem report on your phone",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.176.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.176.dm"
+  "versionCode": 208,
+  "versionName": "0.9.177",
+  "notes": "Change the title of a universe, remove a title with a long press, and Football keeps its channels: beIN, AD Sports and STARZPLAY are back",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.177.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.177.dm"
 }
