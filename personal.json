@@ -1,7 +1,7 @@
 {
-  "versionCode": 206,
-  "versionName": "0.9.175",
-  "notes": "Adding a film or series to a universe no longer freezes the app",
-  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.175.apk",
-  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.175.dm"
+  "versionCode": 207,
+  "versionName": "0.9.176",
+  "notes": "A ring on the titles you started in a universe, the year of each season (three looks in Settings), the director next to the actors, and the problem report on your phone",
+  "apk": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.176.apk",
+  "dm": "https://raw.githubusercontent.com/callmesemo/zagplay-updates/main/zagplay-personal-0.9.176.dm"
 }
